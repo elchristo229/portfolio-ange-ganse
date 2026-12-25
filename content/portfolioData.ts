@@ -577,7 +577,7 @@ Passionné par la gestion intégrée des ressources en eau, la résilience des r
     {
       id: "photo-pont-metal",
       title: "Inspection d'infrastructure de franchissement",
-      src: "/images/ange-pont-geniecivil.jpg",
+      src: process.env.NODE_ENV === 'production' ? '/portfolio-ange-ganse/images/ange-pont-geniecivil.jpg' : '/images/ange-pont-geniecivil.jpg',
       context: "Visite technique et reconnaissance sur un ouvrage d'art en treillis métallique franchissant un cours d'eau.",
       activity: "Inspection de structure et analyse des contraintes de franchissement hydraulique",
       equipment: "Gilet haute visibilité (EPI de classe 2), sac d'intervention terrain",
@@ -587,7 +587,7 @@ Passionné par la gestion intégrée des ressources en eau, la résilience des r
     {
       id: "photo-pirogue-eau",
       title: "Reconnaissance hydrographique en milieu aquatique",
-      src: "/images/ange-hydraulique-lac.jpg",
+      src: process.env.NODE_ENV === 'production' ? '/portfolio-ange-ganse/images/ange-hydraulique-lac.jpg' : '/images/ange-hydraulique-lac.jpg',
       context: "Campagne de terrain et déplacement sur un plan d'eau / fleuve pour reconnaissance de sites de franchissement ou de captage.",
       activity: "Navigation hydrographique et reconnaissance de berges",
       equipment: "Gilet de sauvetage nautique certifié, tenue de travail terrain",

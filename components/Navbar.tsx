@@ -83,9 +83,12 @@ export default function Navbar() {
             className="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-hydro-400 rounded-lg p-1"
             aria-label="Accueil - Ange Précieux GANSE"
           >
-            <div className="relative w-10 h-10 rounded-lg bg-gradient-to-br from-hydro-600 to-navy-800 border border-hydro-400/30 flex items-center justify-center shadow-inner group-hover:border-cyanAccent-400 transition-colors">
-              <span className="font-mono text-cyanAccent-400 font-bold text-sm tracking-wider">APG</span>
-              {/* Hydraulic droplet dot */}
+            <div className="relative w-10 h-10 rounded-lg overflow-hidden border border-hydro-400/40 bg-navy-800 shadow-inner group-hover:border-cyanAccent-400 transition-colors">
+              <img
+                src={process.env.NODE_ENV === 'production' ? '/portfolio-ange-ganse/images/ange-portrait.jpg' : '/images/ange-portrait.jpg'}
+                alt="Portrait de Ange Précieux GANSE"
+                className="w-full h-full object-cover object-top"
+              />
               <span className="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-cyanAccent-400 shadow-[0_0_8px_#22d3ee] animate-pulse" />
             </div>
             <div className="flex flex-col">

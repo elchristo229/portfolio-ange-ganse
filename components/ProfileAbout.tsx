@@ -209,7 +209,7 @@ export default function ProfileAbout() {
               <div className="flex items-start gap-4">
                 <div className="relative w-16 h-16 rounded-xl overflow-hidden shrink-0 border border-cyanAccent-500/30">
                   <Image
-                    src="/images/ange-pont-geniecivil.jpg"
+                    src={process.env.NODE_ENV === 'production' ? '/portfolio-ange-ganse/images/ange-pont-geniecivil.jpg' : '/images/ange-pont-geniecivil.jpg'}
                     alt="Ange Précieux GANSE sur chantier de franchissement"
                     fill
                     className="object-cover"

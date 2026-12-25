@@ -135,7 +135,7 @@ export default function Hero() {
                 {/* The Portrait Image */}
                 <div className="relative aspect-[3/4] w-full overflow-hidden bg-navy-950">
                   <Image
-                    src="/images/ange-portrait.jpg"
+                    src={process.env.NODE_ENV === 'production' ? '/portfolio-ange-ganse/images/ange-portrait.jpg' : '/images/ange-portrait.jpg'}
                     alt="Portrait professionnel de GANSE Kpènoussè Ange Précieux sur un ouvrage d'art"
                     fill
                     priority
