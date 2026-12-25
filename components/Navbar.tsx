@@ -85,9 +85,9 @@ export default function Navbar() {
           >
             <div className="relative w-10 h-10 rounded-lg overflow-hidden border border-hydro-400/40 bg-navy-800 shadow-inner group-hover:border-cyanAccent-400 transition-colors">
               <img
-                src={process.env.NODE_ENV === 'production' ? '/portfolio-ange-ganse/images/ange-portrait.jpg' : '/images/ange-portrait.jpg'}
-                alt="Portrait de Ange Précieux GANSE"
-                className="w-full h-full object-cover object-top"
+                src={process.env.NODE_ENV === 'production' ? '/portfolio-ange-ganse/images/ange-hydraulique-lac.jpg' : '/images/ange-hydraulique-lac.jpg'}
+                alt="Ange Précieux GANSE sur le terrain"
+                className="w-full h-full object-cover object-[50%_35%]"
               />
               <span className="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-cyanAccent-400 shadow-[0_0_8px_#22d3ee] animate-pulse" />
             </div>
